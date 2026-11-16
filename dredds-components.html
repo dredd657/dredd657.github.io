@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dredds Components | Dredds Assets</title>
+<meta name="description" content="Six drop-in gameplay components for Godot 4: follow camera, object pool, screen shake, floating damage text, parallax rig and wave spawner. No autoloads, no dependencies, MIT.">
+<meta name="theme-color" content="#0a0c0f">
+<link rel="canonical" href="https://dredd657.github.io/dredds-components.html">
+<meta property="og:type" content="product">
+<meta property="og:title" content="Dredds Components — six gameplay scripts for Godot 4">
+<meta property="og:description" content="Six gameplay scripts that close the boring gaps: camera, pooling, shake, damage numbers, parallax, waves.">
+<meta property="og:image" content="assets/og-1200x630.png">
+<meta property="og:url" content="https://dredd657.github.io/dredds-components.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/avatar-1024.png">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Dredds Components",
+  "description": "Six drop-in gameplay components for Godot 4: SmoothCameraRig, ObjectPool, ScreenShake, FloatingText, ParallaxFollow and TimedSpawner. No autoloads, no dependencies.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Dredds Assets"
+  },
+  "category": "Game Development Tools",
+  "operatingSystem": "Windows, macOS, Linux",
+  "softwareRequirements": "Godot 4.3+",
+  "offers": {
+    "@type": "Offer",
+    "price": "12.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://dredd657.itch.io/dredds-components"
+  }
+}
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="./" aria-label="Dredds Assets home">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M5 24C15 24 15 8 27 8" fill="none" stroke="#57b0ff" stroke-width="3.4" stroke-linecap="round"/><circle cx="5" cy="24" r="3" fill="#e9eef4"/><circle cx="27" cy="8" r="3" fill="#f5883f"/></svg>
+      </span>
+      <span class="brand-t">Dredds<span class="dim">&nbsp;Assets</span></span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="./">Home</a>
+      <a href="./#assets">Assets</a>
+      <a href="#faq">FAQ</a>
+      <a href="#license">License</a>
+      <a class="btn btn-sm" href="https://dredd657.itch.io/dredds-components" rel="noopener">Buy $12.99</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="wrap prod-head">
+    <div>
+      <p class="kicker">Godot 4.3+ &middot; addon pack &middot; release 1.0.0</p>
+      <h1>Dredds Components</h1>
+      <p class="lede">Six gameplay components you wire once and reuse everywhere: a damped follow camera with look-ahead and world bounds, an allocation-free object pool, trauma-based screen shake, self-freeing damage numbers, a <code>Parallax2D</code> rig and a wave spawner with an alive cap. No autoloads, no singletons, no dependencies.</p>
+      <div class="cta">
+        <a class="btn" href="https://dredd657.itch.io/dredds-components" rel="noopener">Buy on itch.io &mdash; $12.99</a>
+        <a class="btn btn-ghost" href="https://github.com/dredd657" rel="noopener">GitHub</a>
+      </div>
+      <p class="muted small" style="margin-top:16px">MIT licence &middot; 6 scripts, 611 lines &middot; 16 headless checks passing on Godot 4.7.2</p>
+    </div>
+    <figure class="prod-shot">
+      <img src="assets/cover-dredds-components.png" alt="Dredds Components — six drop-in gameplay scripts for Godot 4" width="630" height="500">
+    </figure>
+  </section>
+
+  <section class="wrap">
+    <h2>What's in the pack</h2>
+    <div class="grid3">
+      <div>
+        <h3>SmoothCameraRig</h3>
+        <p class="muted small" style="margin:-4px 0 8px"><code>extends Camera2D</code></p>
+        <p>Damped follow camera with look-ahead, world-bounds clamping and additive shake.</p>
+      </div>
+      <div>
+        <h3>ObjectPool</h3>
+        <p class="muted small" style="margin:-4px 0 8px"><code>extends Node</code></p>
+        <p>Recycles instances with zero allocations after warmup; never grows past its budget.</p>
+      </div>
+      <div>
+        <h3>ScreenShake</h3>
+        <p class="muted small" style="margin:-4px 0 8px"><code>extends Node</code></p>
+        <p>Trauma-based noise shake that layers on any Camera2D without stealing its transform.</p>
+      </div>
+      <div>
+        <h3>FloatingText</h3>
+        <p class="muted small" style="margin:-4px 0 8px"><code>extends Node2D</code></p>
+        <p>Damage and heal numbers that rise, fade and free themselves in one call.</p>
+      </div>
+      <div>
+        <h3>ParallaxFollow</h3>
+        <p class="muted small" style="margin:-4px 0 8px"><code>extends Parallax2D</code></p>
+        <p>Drives Parallax2D layers from a camera with independent drift rates and infinite wrapping.</p>
+      </div>
+      <div>
+        <h3>TimedSpawner</h3>
+        <p class="muted small" style="margin:-4px 0 8px"><code>extends Node2D</code></p>
+        <p>Wave-based spawning with an alive cap and difficulty scaling.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap band">
+    <h2>Three lines to a working camera</h2>
+    <div class="grid2">
+      <div>
+        <pre class="code">var rig := SmoothCameraRig.new()
+add_child(rig)
+rig.bounds = Rect2(0, 0, 4096, 2048)
+rig.follow_speed = 4.0
+rig.set_target(player)
+rig.make_current()
+
+# damage numbers anywhere
+FloatingText.popup(self, enemy.global_position, 42.0, true)
+
+# pooled bullets
+var bullet := pool.spawn(muzzle.global_position)
+pool.despawn(bullet)</pre>
+      </div>
+      <div>
+        <h3>Verified, not just written</h3>
+        <p>The pack root is a runnable Godot project. Open the folder in Godot and press
+          <kbd>F5</kbd> to watch all six components work together; ship-day checks are scripted too:</p>
+        <pre class="code">godot --headless --path . \
+  --script res://demo/runtime_check.gd</pre>
+        <p>16 checks pass on Godot 4.7.2 stable: camera snap / follow / bounds clamp, pool prewarm /
+          cap / recycle / despawn, shake displacement / base restore, floating-text spawn / self-free,
+          parallax tracking, spawner signal / alive cap / stop.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Install</h2>
+    <div class="grid2">
+      <div>
+        <ol class="steps">
+          <li>Copy <code>addons/dredds_components/</code> into your project's <code>addons/</code> folder.</li>
+          <li>Open the project once so Godot registers the <code>class_name</code> globals.</li>
+          <li>Add the node you need, or call <code>new()</code> from code, and set the exports.</li>
+        </ol>
+        <p class="muted small">Nothing to enable in Project Settings. These are plain
+          <code>Node</code>/<code>Node2D</code>/<code>Camera2D</code>/<code>Parallax2D</code> subclasses, so
+          they work in 2D scenes on every renderer, including Mobile and Compatibility.</p>
+      </div>
+      <div>
+        <pre class="code">your_project/
+└── addons/
+    └── dredds_components/
+        ├── smooth_camera_rig.gd
+        ├── object_pool.gd
+        ├── screen_shake.gd
+        ├── floating_text.gd
+        ├── parallax_follow.gd
+        └── timed_spawner.gd</pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap band">
+    <h2>What it isn't</h2>
+    <div class="grid2">
+      <div>
+        <ul class="cross">
+          <li><b>Not a framework.</b> No autoload, no singleton, no service locator, no base class to
+            inherit. Six scripts you can read in ten minutes.</li>
+          <li><b>Not a 3D kit.</b> Everything is 2D, and the camera rig is a <code>Camera2D</code>
+            subclass.</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="cross">
+          <li><b>Not Godot 3.</b> <code>@export</code>, <code>instantiate()</code>, <code>await</code>
+            and <code>.emit()</code> throughout.</li>
+          <li><b>ParallaxFollow needs Godot 4.3+</b> because <code>Parallax2D</code> does. On older 4.x
+            use the other five and keep your existing <code>ParallaxBackground</code>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Specs</h2>
+    <table class="spec-table">
+      <tbody>
+        <tr><th>Version</th><td>1.0.0</td></tr>
+        <tr><th>Engine</th><td>Godot 4.3+ (verified on 4.7.2-stable)</td></tr>
+        <tr><th>Language</th><td>GDScript, 611 lines across 6 scripts</td></tr>
+        <tr><th>Download</th><td>One ZIP, 206 KB &mdash; Windows, macOS and Linux</td></tr>
+        <tr><th>Contents</th><td><code>addons/dredds_components/</code> (6 scripts + <code>.uid</code> files), a runnable demo project and a headless runtime harness</td></tr>
+        <tr><th>Verification</th><td>16 checks passing headless on Godot 4.7.2: camera, pool, shake, text, parallax, spawner</td></tr>
+        <tr><th>License</th><td>MIT &mdash; commercial use, modification and shipping allowed</td></tr>
+        <tr><th>Dependencies</th><td>None. No autoload, no singleton, no third-party code</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="wrap band" id="license">
+    <h2>License</h2>
+    <div class="grid2">
+      <div>
+        <h3>You can</h3>
+        <ul class="check">
+          <li>Use it in unlimited personal and commercial Godot projects.</li>
+          <li>Ship games made with it &mdash; no royalties, no attribution required.</li>
+          <li>Modify it, rename classes, fold it into your own base classes.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>You can't</h3>
+        <ul class="cross">
+          <li>Redistribute or resell the source as an asset pack, modified or not.</li>
+          <li>Bundle it into another template or starter kit you sell.</li>
+          <li>Claim you wrote it &mdash; MIT still requires the copyright notice in the source.</li>
+        </ul>
+        <p class="muted small">One licence per developer. Studio seats and site licences on request:
+          <a href="mailto:dreddsassets@gmail.com">dreddsassets@gmail.com</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap faq" id="faq">
+    <h2>FAQ</h2>
+
+    <details open>
+      <summary>Do I have to enable a plugin?</summary>
+      <p>No. There's nothing in Project Settings to touch &mdash; open the project once so Godot registers the <code>class_name</code> globals, then use the classes from the Add Node dialog or from code.</p>
+    </details>
+    <details>
+      <summary>Will this work on the Mobile and Compatibility renderers?</summary>
+      <p>Yes. Everything is <code>Node</code>/<code>Node2D</code>/<code>Camera2D</code>/<code>Parallax2D</code> script work &mdash; no shaders, no compute, nothing renderer-specific.</p>
+    </details>
+    <details>
+      <summary>Does it work in Godot 3.x?</summary>
+      <p>No. It uses <code>@export</code>, <code>instantiate()</code>, <code>await</code> and signal <code>.emit()</code>. Only <code>ParallaxFollow</code> needs 4.3+; the other five run on any 4.x.</p>
+    </details>
+    <details>
+      <summary>How do I know the pooling and shake code is right?</summary>
+      <p>The pack ships its own harness: <code>godot --headless --path . --script res://demo/runtime_check.gd</code> runs 16 checks including pool cap, recycle and despawn, shake displacement and base restore. Run it yourself before you trust it in a build.</p>
+    </details>
+    <details>
+      <summary>Are the scripts AI-generated?</summary>
+      <p>Initial drafts came from a local open-weights model, then were reviewed, corrected and verified by hand: every file parse-checked with the Godot 4.7.2 headless compiler, the public API checked against the documented contract, and logic bugs in pooling and camera shake fixed manually. The demo scene, harness and README are hand-written.</p>
+    </details>
+    <details>
+      <summary>Do updates cost extra?</summary>
+      <p>No. Updates to this pack are free for buyers &mdash; itch.io notifies you, or re-download the ZIP.</p>
+    </details>
+  </section>
+
+  <section class="wrap">
+    <h2>Changelog</h2>
+    <div class="changelog">
+      <div class="release">
+        <p class="rel-head"><b>1.0.0</b> <span class="muted">&mdash; first release</span></p>
+        <ul>
+          <li>Six components: SmoothCameraRig, ObjectPool, ScreenShake, FloatingText, ParallaxFollow, TimedSpawner.</li>
+          <li>Runnable demo project (<kbd>F5</kbd>) and a 16-check headless runtime harness.</li>
+          <li>Verified parse-clean and run-clean on Godot 4.7.2 stable.</li>
+          <li>Node removal paths iterate backwards or hold a bound reference, so indices shift safely as nodes die.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="buy-final">
+      <div>
+        <h2 style="margin-bottom:6px">Dredds Components</h2>
+        <p class="muted" style="margin:0">$12.99 &middot; Godot 4.3+ &middot; 206 KB ZIP &middot; MIT licence &middot; free updates to buyers</p>
+      </div>
+      <a class="btn" href="https://dredd657.itch.io/dredds-components" rel="noopener">Buy on itch.io</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <p>&copy; 2026 Dredds Assets &middot; built by Dredd</p>
+    <p class="links">
+      <a href="https://dredd657.itch.io" rel="noopener">itch.io</a>
+      <a href="https://github.com/dredd657" rel="noopener">GitHub</a>
+      <a href="https://www.youtube.com/@dredd657" rel="noopener">YouTube</a>
+      <a href="https://x.com/dredd657" rel="noopener">X</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
