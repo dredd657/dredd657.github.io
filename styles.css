@@ -160,3 +160,7 @@ footer{border-top:1px solid var(--line); margin-top:60px; padding:28px 0 40px; c
   .spec-table th{width:40%}
   .buy-final{padding:20px}
 }
+
+/* itch.io buy widget */
+.buy-embed{margin:22px 0 6px}
+.buy-embed iframe{width:552px;max-width:100%;border:0;border-radius:8px;display:block}
